@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build GTK Project",
+            "type": "shell",
+            "command": "gcc \"${file}\" -o \"${fileDirname}/${fileBasenameNoExtension}\" `pkg-config --cflags --libs gtk+-3.0`",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
